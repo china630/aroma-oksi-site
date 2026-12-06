@@ -77,4 +77,4 @@ Allow: /
 User-agent: DuckAssistBot
 Allow: /
 
-Sitemap: https://aromaoksi.com/sitemap.xml
+Sitemap: https://aroma-oksi-f99tg.ondigitalocean.app/sitemap.xml

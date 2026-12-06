@@ -3,13 +3,13 @@
 > Сайт Оксаны Степенко — психолога-тренера ДМД, ароматерапевта и создателя AromaSoul. Авторские ароматы для успеха и процветания: шесть ароматов-талисманов, Пирамида из семи ароматов, сессии ДМД (дыхание, музыка, движение) и ароматерапия пространств. Язык сайта — русский. Заказы и заявки оформляются через WhatsApp, цены на сайте не указаны.
 
 ## Разделы
-- [Главная](https://aromaoksi.com/): представление, четыре основных раздела
-- [Талисманы](https://aromaoksi.com/talismany/): шесть ароматов — Успех, Счастливые отношения, Изобилие, Путешествия, Деньги, Счастье; у каждого свой ритуал
-- [Пирамида ароматов](https://aromaoksi.com/piramida-aromatov/): семь уровней — Устойчивость, Баланс, Счастливые отношения, Деньги, Успех, Радость, Сияние; можно заказать весь комплект из семи ароматов
-- [Сессии ДМД](https://aromaoksi.com/seansy-dmd/): индивидуальные и групповые сессии ДМД — дыхание, музыка, движение
-- [Ароматерапия пространств](https://aromaoksi.com/aromaterapiya-prostranstv/): ароматерапевтические комнаты для санаториев, реабилитационных центров и корпораций (классический формат и Smart Aromatherapy, концепция NAFTA Smart Aromatherapy), арома- и интерьерный дизайн для домов, офисов, гостиниц и студий
-- [Обо мне](https://aromaoksi.com/obo-mne/): Оксана Степенко, образование, опыт
-- [Контакты](https://aromaoksi.com/kontakty/): WhatsApp, Telegram, Instagram @aromaqueen_oksana
+- [Главная](https://aroma-oksi-f99tg.ondigitalocean.app/): представление, четыре основных раздела
+- [Талисманы](https://aroma-oksi-f99tg.ondigitalocean.app/talismany/): шесть ароматов — Успех, Счастливые отношения, Изобилие, Путешествия, Деньги, Счастье; у каждого свой ритуал
+- [Пирамида ароматов](https://aroma-oksi-f99tg.ondigitalocean.app/piramida-aromatov/): семь уровней — Устойчивость, Баланс, Счастливые отношения, Деньги, Успех, Радость, Сияние; можно заказать весь комплект из семи ароматов
+- [Сессии ДМД](https://aroma-oksi-f99tg.ondigitalocean.app/seansy-dmd/): индивидуальные и групповые сессии ДМД — дыхание, музыка, движение
+- [Ароматерапия пространств](https://aroma-oksi-f99tg.ondigitalocean.app/aromaterapiya-prostranstv/): ароматерапевтические комнаты для санаториев, реабилитационных центров и корпораций (классический формат и Smart Aromatherapy, концепция NAFTA Smart Aromatherapy), арома- и интерьерный дизайн для домов, офисов, гостиниц и студий
+- [Обо мне](https://aroma-oksi-f99tg.ondigitalocean.app/obo-mne/): Оксана Степенко, образование, опыт
+- [Контакты](https://aroma-oksi-f99tg.ondigitalocean.app/kontakty/): WhatsApp, Telegram, Instagram @aromaqueen_oksana
 
 ## Факты
 - Бренд ароматов: AromaSoul. Название сайта: Aroma Oksi.
@@ -18,5 +18,5 @@
 - Instagram: https://www.instagram.com/aromaqueen_oksana/
 
 ## Служебное
-- [Карта сайта](https://aromaoksi.com/sitemap.xml)
+- [Карта сайта](https://aroma-oksi-f99tg.ondigitalocean.app/sitemap.xml)
 - Для автоматических агентов: контент доступен без JavaScript; структурированные данные schema.org (JSON-LD) есть на каждой странице.
